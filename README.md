@@ -1,16 +1,16 @@
 ### 🚀 Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [nexu-io/opengame](https://github.com/nexu-io/opengame)<br>
-2. ⭐ Starred [clauderic/dnd-kit](https://github.com/clauderic/dnd-kit)<br>
-3. ⭐ Starred [yetone/magpie](https://github.com/yetone/magpie)<br>
-4. ⭐ Starred [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator)<br>
-5. ⭐ Starred [happier-dev/happier](https://github.com/happier-dev/happier)<br>
-6. ⭐ Starred [get-bb/bb](https://github.com/get-bb/bb)<br>
-7. ⭐ Starred [XinaTian/MROffice](https://github.com/XinaTian/MROffice)<br>
-8. ⭐ Starred [solidjs/solid](https://github.com/solidjs/solid)<br>
-9. ⭐ Starred [ythx-101/live-panel-skill](https://github.com/ythx-101/live-panel-skill)<br>
-10. ⭐ Starred [ImChong/Robotics_Notebooks](https://github.com/ImChong/Robotics_Notebooks)<br>
+1. ⭐ Starred [anomalyco/rune](https://github.com/anomalyco/rune)<br>
+2. ⭐ Starred [xikhar/papercraft](https://github.com/xikhar/papercraft)<br>
+3. ⭐ Starred [nexu-io/opengame](https://github.com/nexu-io/opengame)<br>
+4. ⭐ Starred [clauderic/dnd-kit](https://github.com/clauderic/dnd-kit)<br>
+5. ⭐ Starred [yetone/magpie](https://github.com/yetone/magpie)<br>
+6. ⭐ Starred [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator)<br>
+7. ⭐ Starred [happier-dev/happier](https://github.com/happier-dev/happier)<br>
+8. ⭐ Starred [get-bb/bb](https://github.com/get-bb/bb)<br>
+9. ⭐ Starred [XinaTian/MROffice](https://github.com/XinaTian/MROffice)<br>
+10. ⭐ Starred [solidjs/solid](https://github.com/solidjs/solid)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ### ✈️ Recent Posts
