@@ -1,16 +1,8 @@
 ### 🚀 Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [anomalyco/rune](https://github.com/anomalyco/rune)<br>
-2. ⭐ Starred [xikhar/papercraft](https://github.com/xikhar/papercraft)<br>
-3. ⭐ Starred [nexu-io/opengame](https://github.com/nexu-io/opengame)<br>
-4. ⭐ Starred [clauderic/dnd-kit](https://github.com/clauderic/dnd-kit)<br>
-5. ⭐ Starred [yetone/magpie](https://github.com/yetone/magpie)<br>
-6. ⭐ Starred [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator)<br>
-7. ⭐ Starred [happier-dev/happier](https://github.com/happier-dev/happier)<br>
-8. ⭐ Starred [get-bb/bb](https://github.com/get-bb/bb)<br>
-9. ⭐ Starred [XinaTian/MROffice](https://github.com/XinaTian/MROffice)<br>
-10. ⭐ Starred [solidjs/solid](https://github.com/solidjs/solid)<br>
+1. ⭐ Starred [qiayue/pvuv.ai](https://github.com/qiayue/pvuv.ai)<br>
+2. ⭐ Starred [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ### ✈️ Recent Posts
