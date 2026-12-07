@@ -9,6 +9,7 @@
 ### ✈️ Recent Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [三张周刊封面练习：选图、生成与发布 Skill](https://yindongliang.com/posts/weekly-cover-skill/)
 - [当 Agent 替你干活时，如何保持批判性思维](https://yindongliang.com/posts/critical-thinking-when-agents-do-the-work/)
 - [Dan Koe《如何在一天内彻底修复你的人生》核心总结与相关 Skills](https://yindongliang.com/posts/dan-koe-one-day-life-reset/)
 - [现代编辑器与协作技术栈：从一次输入到可靠保存](https://yindongliang.com/docs/Frontend/modern-editor-collaboration-stack/)
@@ -18,5 +19,4 @@
 - [ZIP 流式压缩：为什么可以边生成边写入](https://yindongliang.com/posts/zip-streaming-deflate-data-descriptor-central-directory/)
 - [Clerk CIMD：Client ID Metadata Document 原理、场景与 MCP](https://yindongliang.com/posts/clerk-cimd-client-id-metadata-documents/)
 - [主干静默与 SHA 晋升：快速迭代下的预发与生产部署](https://yindongliang.com/posts/trunk-silent-sha-promotion-staging-production/)
-- [Puck 与 GrapesJS：建站 SDK 的编辑模型、扩展能力与选型](https://yindongliang.com/posts/puck-grapesjs-comparison/)
 <!-- BLOG-POST-LIST:END -->
