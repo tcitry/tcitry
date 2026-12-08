@@ -1,9 +1,10 @@
 ### 🚀 Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [nexu-io/openmotion](https://github.com/nexu-io/openmotion)<br>
-2. ⭐ Starred [qiayue/pvuv.ai](https://github.com/qiayue/pvuv.ai)<br>
-3. ⭐ Starred [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer)<br>
+1. ⭐ Starred [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype)<br>
+2. ⭐ Starred [nexu-io/openmotion](https://github.com/nexu-io/openmotion)<br>
+3. ⭐ Starred [qiayue/pvuv.ai](https://github.com/qiayue/pvuv.ai)<br>
+4. ⭐ Starred [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ### ✈️ Recent Posts
