@@ -1,10 +1,11 @@
 ### 🚀 Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [cloudflare/cloudflare-os](https://github.com/cloudflare/cloudflare-os)<br>
-2. ⭐ Starred [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype)<br>
-3. ⭐ Starred [nexu-io/openmotion](https://github.com/nexu-io/openmotion)<br>
-4. ⭐ Starred [qiayue/pvuv.ai](https://github.com/qiayue/pvuv.ai)<br>
+1. ⭐ Starred [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)<br>
+2. ⭐ Starred [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)<br>
+3. ⭐ Starred [cloudflare/cloudflare-os](https://github.com/cloudflare/cloudflare-os)<br>
+4. ⭐ Starred [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype)<br>
+5. ⭐ Starred [nexu-io/openmotion](https://github.com/nexu-io/openmotion)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ### ✈️ Recent Posts
