@@ -5,7 +5,6 @@
 2. ⭐ Starred [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)<br>
 3. ⭐ Starred [cloudflare/cloudflare-os](https://github.com/cloudflare/cloudflare-os)<br>
 4. ⭐ Starred [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype)<br>
-5. ⭐ Starred [nexu-io/openmotion](https://github.com/nexu-io/openmotion)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ### ✈️ Recent Posts
