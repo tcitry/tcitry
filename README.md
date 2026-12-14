@@ -1,10 +1,11 @@
 ### 🚀 Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)<br>
-2. ⭐ Starred [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)<br>
-3. ⭐ Starred [cloudflare/cloudflare-os](https://github.com/cloudflare/cloudflare-os)<br>
-4. ⭐ Starred [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype)<br>
+1. ⭐ Starred [davidondrej/cloudroom](https://github.com/davidondrej/cloudroom)<br>
+2. ⭐ Starred [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)<br>
+3. ⭐ Starred [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)<br>
+4. ⭐ Starred [cloudflare/cloudflare-os](https://github.com/cloudflare/cloudflare-os)<br>
+5. ⭐ Starred [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ### ✈️ Recent Posts
