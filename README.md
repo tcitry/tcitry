@@ -7,6 +7,7 @@
 4. ⭐ Starred [cloudflare/cloudflare-os](https://github.com/cloudflare/cloudflare-os)<br>
 5. ⭐ Starred [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype)<br>
 6. ⭐ Starred [nexu-io/openmotion](https://github.com/nexu-io/openmotion)<br>
+7. ⭐ Starred [qiayue/pvuv.ai](https://github.com/qiayue/pvuv.ai)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ### ✈️ Recent Posts
