@@ -8,6 +8,9 @@
 5. ⭐ Starred [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype)<br>
 6. ⭐ Starred [nexu-io/openmotion](https://github.com/nexu-io/openmotion)<br>
 7. ⭐ Starred [qiayue/pvuv.ai](https://github.com/qiayue/pvuv.ai)<br>
+8. ⭐ Starred [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer)<br>
+9. ⭐ Starred [anomalyco/rune](https://github.com/anomalyco/rune)<br>
+10. ⭐ Starred [xikhar/papercraft](https://github.com/xikhar/papercraft)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ### ✈️ Recent Posts
