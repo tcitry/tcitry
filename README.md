@@ -1,16 +1,16 @@
 ### 🚀 Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [davidondrej/cloudroom](https://github.com/davidondrej/cloudroom)<br>
-2. ⭐ Starred [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)<br>
-3. ⭐ Starred [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)<br>
-4. ⭐ Starred [cloudflare/cloudflare-os](https://github.com/cloudflare/cloudflare-os)<br>
-5. ⭐ Starred [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype)<br>
-6. ⭐ Starred [nexu-io/openmotion](https://github.com/nexu-io/openmotion)<br>
-7. ⭐ Starred [qiayue/pvuv.ai](https://github.com/qiayue/pvuv.ai)<br>
-8. ⭐ Starred [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer)<br>
-9. ⭐ Starred [anomalyco/rune](https://github.com/anomalyco/rune)<br>
-10. ⭐ Starred [xikhar/papercraft](https://github.com/xikhar/papercraft)<br>
+1. ⭐ Starred [Jingran96/jr-agent](https://github.com/Jingran96/jr-agent)<br>
+2. ⭐ Starred [davidondrej/cloudroom](https://github.com/davidondrej/cloudroom)<br>
+3. ⭐ Starred [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)<br>
+4. ⭐ Starred [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice)<br>
+5. ⭐ Starred [cloudflare/cloudflare-os](https://github.com/cloudflare/cloudflare-os)<br>
+6. ⭐ Starred [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype)<br>
+7. ⭐ Starred [nexu-io/openmotion](https://github.com/nexu-io/openmotion)<br>
+8. ⭐ Starred [qiayue/pvuv.ai](https://github.com/qiayue/pvuv.ai)<br>
+9. ⭐ Starred [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer)<br>
+10. ⭐ Starred [anomalyco/rune](https://github.com/anomalyco/rune)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ### ✈️ Recent Posts
